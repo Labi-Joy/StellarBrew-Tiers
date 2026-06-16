@@ -22,9 +22,9 @@ The frontend streams events from both contracts and updates the wall, leaderboar
 
 ## 🚀 Live demo
 
-**[stellar-brew-tiers.vercel.app](https://stellar-brew-tiers.vercel.app/)** *(URL goes here once Vercel deploy is live)*
+**[stellar-brew-tiers.vercel.app](https://stellar-brew-tiers.vercel.app/)**
 
-**Demo video** *(1–2 minutes)*: *(YouTube/Loom URL goes here after recording)*
+**Demo video** *(1–2 minutes)*: **[watch on Loom ↗](https://www.loom.com/share/f78a62daeca04c5eaf70496afd1afd46)**
 
 ---
 
