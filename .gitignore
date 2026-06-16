@@ -1,0 +1,30 @@
+# Node / Vite
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+coverage
+
+# Rust / Cargo
+target
+
+# Stellar CLI snapshots / build artifacts
+.stellar
+**/test_snapshots/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Env files (the .env.example is the documented template)
+.env
+.env.*
+!.env.example
